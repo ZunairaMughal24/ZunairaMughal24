@@ -157,5 +157,5 @@ A task management app designed specifically for users with ADHD — featuring co
 ---
 
 <p align="center">
-  <i>✨ Turning ideas into actual software. No fluff. ✨</i>
+  <i>Turning ideas into actual software. No fluff.</i>
 </p>
